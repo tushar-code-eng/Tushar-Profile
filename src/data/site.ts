@@ -48,7 +48,7 @@ export const introVideo: {
 // Proof points shown next to the video. Keep to 3.
 export const stats = [
   { value: "5.0★", label: "Upwork rating" },
-  { value: "4+", label: "Years building" },
+  { value: "5+", label: "Years building" },
   { value: "1,200+", label: "Hours on one client project" },
 ];
 
