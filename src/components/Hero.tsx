@@ -24,6 +24,13 @@ export default function Hero() {
 
           <p className="hero-value">{profile.valueProp}</p>
 
+          {profile.promise && (
+            <p className="hero-promise">
+              <span aria-hidden>⚡</span>
+              {profile.promise}
+            </p>
+          )}
+
           <ul className="hero-stats">
             {stats.map((s) => (
               <li key={s.label}>

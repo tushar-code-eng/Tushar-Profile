@@ -65,7 +65,9 @@ ul, ol { list-style: none; }
   gap: 24px;
   align-items: stretch;
 }
-.hero-video { min-width: 0; }
+.hero-video { min-width: 0; container-type: inline-size; }
+/* Video is at least 16:9, and stretches to match the side panel if that is taller */
+.hero-video .video-frame { aspect-ratio: auto; height: 100%; min-height: calc(100cqw * 9 / 16); }
 
 .video-frame {
   position: relative; width: 100%; aspect-ratio: 16 / 9;
@@ -93,8 +95,8 @@ ul, ol { list-style: none; }
 .video-placeholder-sub { color: var(--muted); font-size: 0.95rem; }
 
 .hero-panel {
-  display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
-  padding: 26px 24px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  padding: 22px 22px;
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
   min-width: 0;
 }
@@ -110,17 +112,24 @@ ul, ol { list-style: none; }
 
 .hero-name { font-size: clamp(1.6rem, 2.2vw, 2.3rem); }
 .hero-role { color: var(--accent); font-weight: 500; margin-top: 4px; }
-.hero-value { color: var(--muted); font-size: 0.98rem; }
+.hero-value { color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
+.hero-promise {
+  display: flex; align-items: center; gap: 10px;
+  padding: 10px 14px; border-radius: 12px;
+  background: var(--accent-soft); border: 1px solid rgba(255, 107, 61, 0.35);
+  color: var(--text); font-family: var(--font-display); font-weight: 600; font-size: 1.02rem; line-height: 1.3;
+}
+.hero-promise span { font-size: 1.2rem; }
 
 .hero-stats {
   display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
-  padding: 14px 0; border-block: 1px solid var(--border);
+  padding: 12px 0; border-block: 1px solid var(--border);
 }
 .hero-stats li { display: flex; flex-direction: column; }
 .hero-stats strong { font-family: var(--font-display); font-size: 1.35rem; }
 .hero-stats span { color: var(--muted); font-size: 0.72rem; line-height: 1.3; }
 
-.hero-ctas { display: flex; flex-direction: column; gap: 10px; }
+.hero-ctas { display: flex; flex-direction: column; gap: 8px; }
 .hero-meta { color: var(--muted); font-size: 0.8rem; }
 
 /* ── Sections ── */

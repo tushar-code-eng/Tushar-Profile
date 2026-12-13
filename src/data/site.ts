@@ -11,6 +11,8 @@ export const profile = {
   role: "Problem solver · Software engineer",
   valueProp:
     "Bring me the problem, not just the spec. I work out what your business actually needs, build it end to end, and own it until it works.",
+  // Highlighted promise in the hero panel. Leave empty ("") to hide it.
+  promise: "Get your idea working within 3 days!",
   availability: {
     open: true, // set false to show "Currently booked"
     label: "Available for new projects",
