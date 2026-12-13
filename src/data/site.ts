@@ -16,7 +16,7 @@ export const profile = {
     label: "Available for new projects",
   },
   location: "India · Working with clients worldwide",
-  email: "hello@example.com", // TODO: your real email
+  email: "", // optional: add an email to show an email button in the Contact section
   bookingUrl: "#contact", // TODO: Calendly / Cal.com link, e.g. "https://calendly.com/you"
   upworkUrl: "https://www.upwork.com/", // TODO: your Upwork profile link
   socials: [

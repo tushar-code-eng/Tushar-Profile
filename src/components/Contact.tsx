@@ -11,12 +11,19 @@ export default function Contact() {
             Tell me what&apos;s slowing your business down. I&apos;ll tell you honestly how I&apos;d fix it.
           </p>
           <div className="hero-ctas contact-ctas">
-            <a href={profile.bookingUrl === "#contact" ? `mailto:${profile.email}` : profile.bookingUrl} className="btn btn-primary">
-              Book a free call
+            <a
+              href={profile.bookingUrl !== "#contact" ? profile.bookingUrl : profile.upworkUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="btn btn-primary"
+            >
+              {profile.bookingUrl !== "#contact" ? "Book a free call" : "Message me on Upwork"}
             </a>
-            <a href={`mailto:${profile.email}`} className="btn btn-ghost">
-              {profile.email}
-            </a>
+            {profile.email && (
+              <a href={`mailto:${profile.email}`} className="btn btn-ghost">
+                {profile.email}
+              </a>
+            )}
           </div>
           <ul className="socials">
             {profile.socials.map((s) => (
