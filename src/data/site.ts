@@ -18,10 +18,10 @@ export const profile = {
   location: "India · Working with clients worldwide",
   email: "", // optional: add an email to show an email button in the Contact section
   bookingUrl: "#contact", // TODO: Calendly / Cal.com link, e.g. "https://calendly.com/you"
-  upworkUrl: "https://www.upwork.com/", // TODO: your Upwork profile link
+  upworkUrl: "https://www.upwork.com/freelancers/~01adae8673d8d4410e",
   socials: [
     // TODO: replace with your real profile links (remove any you don't use)
-    { label: "Upwork", href: "https://www.upwork.com/" },
+    { label: "Upwork", href: "https://www.upwork.com/freelancers/~01adae8673d8d4410e" },
     { label: "LinkedIn", href: "https://www.linkedin.com/" },
     { label: "GitHub", href: "https://github.com/" },
   ],
