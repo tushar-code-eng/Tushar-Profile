@@ -8,7 +8,7 @@
 
 export const profile = {
   name: "Tushar Bajaj",
-  role: "Problem solver · Software engineer",
+  role: "GHL | Automation | Business Systems | AI",
   valueProp:
     "Bring me the problem, not just the spec. I work out what your business actually needs, build it end to end, and own it until it works.",
   // Highlighted promise in the hero panel. Leave empty ("") to hide it.

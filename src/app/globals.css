@@ -111,7 +111,8 @@ ul, ol { list-style: none; }
 @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
 
 .hero-name { font-size: clamp(1.6rem, 2.2vw, 2.3rem); }
-.hero-role { color: var(--accent); font-weight: 500; margin-top: 4px; }
+.hero-role { color: var(--accent); font-weight: 500; margin-top: 4px; text-wrap: balance; }
+.hero-role span { white-space: nowrap; }
 .hero-value { color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
 .hero-promise {
   display: flex; align-items: center; gap: 10px;

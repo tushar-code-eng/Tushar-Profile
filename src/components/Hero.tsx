@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import IntroVideo from "./IntroVideo";
 import { profile, stats } from "@/data/site";
 
@@ -19,7 +20,18 @@ export default function Hero() {
 
           <div>
             <h1 className="hero-name">{profile.name}</h1>
-            <p className="hero-role">{profile.role}</p>
+            <p className="hero-role">
+              {/* each item stays whole when the line wraps */}
+              {profile.role.split("|").map((part, i, all) => (
+                <Fragment key={i}>
+                  <span>
+                    {part.trim()}
+                    {i < all.length - 1 ? " |" : ""}
+                  </span>
+                  {i < all.length - 1 ? " " : ""}
+                </Fragment>
+              ))}
+            </p>
           </div>
 
           <p className="hero-value">{profile.valueProp}</p>
@@ -41,10 +53,7 @@ export default function Hero() {
           </ul>
 
           <div className="hero-ctas">
-            <a href={profile.bookingUrl} className="btn btn-primary">
-              Book a free call
-            </a>
-            <a href="#work" className="btn btn-ghost">
+            <a href="#work" className="btn btn-primary">
               See my work ↓
             </a>
           </div>
